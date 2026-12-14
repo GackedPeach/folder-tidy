@@ -41,7 +41,7 @@ Date sorting uses filesystem dates, not photo capture dates or Google Takeout si
 
 ## Working on the code
 
-Built with Python and Tkinter, with some AI coding help along the way. The app uses the Python standard library; packaged downloads include the runtime.
+Built with Python and Tkinter. The app uses the Python standard library; packaged downloads include the runtime.
 
 [Run from source and full app notes](file-organiser-pro/) · [Build instructions](packaging/) · [All releases](https://github.com/GackedPeach/folder-tidy/releases)
 

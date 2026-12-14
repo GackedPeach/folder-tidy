@@ -155,15 +155,15 @@ check on Windows, Linux and both Mac architectures before publishing all
 downloads together. The packaged check launches Tk, previews fixture files,
 creates independent copies, checks originals and verifies a saved report.
 This is automated beta validation; broader testing on users' own machines
-and storage setups is still welcome.
+and storage setups is still welcome. Development has included AI coding
+assistance from ChatGPT and Grok.
 
 ## Project background
 
 This is a practical personal tool for sorting very untidy local downloads and
 backups, especially Google Takeout exports with thousands of photos, videos
 and device files. It is still early development, with reliability, clear
-previews and usability taking priority. Development has included AI coding
-assistance from ChatGPT and Grok.
+previews and usability taking priority.
 
 Version history: v1.0 prototype → v1.1 safety and usability → v1.1.1 Windows
 reliability fixes → v1.2 copy-only organisation, clearer date options and a
